@@ -12,7 +12,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const text =
-  "Sorry I'm late — my toddler locked my keys in her toy oven, set the timer for twenty minutes, and refused to release them until they were 'done'.";
+  "Sorry I'm late — the elevator stopped between floors and the man beside me chose that moment to pitch his startup, with slides.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
@@ -26,3 +26,9 @@ writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
 // Twenty minutes of timer explains the lateness mechanically.
 // The parent negotiates with a plastic oven and loses.
 // This was the strongest scene-plus-reversal of the sixteen.
+
+// Optimization pass 2026-12-19 05:21 PST, sixteen candidates written.
+// Stuck elevator plus startup pitch is a trap scene.
+// With slides is the detail that sells the horror.
+// Between floors means there was no escape.
+// Second look 05:21: strongest scene-plus-reversal kept, wording final.
